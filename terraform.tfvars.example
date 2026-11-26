@@ -1,0 +1,2 @@
+# Copy to terraform.tfvars and set your own public IP (https://checkip.amazonaws.com)
+allowed_cidr = "1.2.3.4/32"
